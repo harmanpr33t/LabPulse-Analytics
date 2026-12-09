@@ -14,11 +14,3 @@ An interactive diagnostic lab analytics and SQL reporting dashboard built with *
 
 ### Channel Volume Summary
 ![Channel Summary](screenshots/channel_and_sql_summary.png)
-
-## How to Run
-
-```bash
-python db.py
-python queries.py
-python -m streamlit run app.py
-```
